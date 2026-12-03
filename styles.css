@@ -117,7 +117,7 @@ nav ul li a {
       font-family: system-ui, -apple-system, sans-serif;
     }
 
-    /* Estilo para el bloque <aside> */
+  
     .info-adicional {
       background-color: #eff6ff;
       border-left: 4px solid #ebcd25;
@@ -253,3 +253,228 @@ nav ul li a {
     color: #eafd93;
     text-decoration: underline;
   }
+
+
+:root {
+    --ink: #24221e;
+    --muted: #716d65;
+    --gold: #bf9147;
+    --gold-dark: #8a6a3a;
+    --cream: #faf8f3;
+    --line: #e8e2d8;
+    --white: #fff;
+}
+body.pagina-menu {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    color: var(--ink);
+    background-color: var(--cream);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.6;
+}
+
+body.pagina-menu * {
+    box-sizing: border-box;
+}
+
+.site-header {
+    width: 100%;
+    background-color: #fffdf8;
+    border-bottom: 2px solid var(--gold);
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.nav {
+    width: min(1200px, calc(100% - 50px));
+    min-height: 85px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.brand {
+    color: #30271e;
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.brand span {
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-links a {
+    color: #40372d;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a[aria-current="page"] {
+    color: var(--gold);
+}
+
+.menu-hero {
+    padding: 85px 20px;
+    background-color: var(--cream);
+    text-align: center;
+}
+
+.menu-hero h1 {
+    margin: 15px 0;
+    color: #30271e;
+    font-size: 46px;
+}
+
+.menu-hero p {
+    max-width: 650px;
+    margin: 12px auto;
+    color: var(--muted);
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.menu-subtitle {
+    color: #a77b35;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+/* Contenedor del menú */
+.menu-container {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 50px 20px;
+}
+
+.menu-search {
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+.menu-search h2 {
+    color: #30271e;
+    font-family: Georgia, serif;
+    font-size: 30px;
+}
+
+.menu-search p {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.search-controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.search-controls input,
+.search-controls select {
+    width: 280px;
+    padding: 14px 16px;
+    background-color: var(--white);
+    border: 1px solid #d8cbb8;
+    border-radius: 8px;
+    color: #30271e;
+    outline: none;
+    font-size: 14px;
+}
+
+.search-controls input:focus,
+.search-controls select:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(191, 145, 71, 0.12);
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.plato-card {
+    overflow: hidden;
+    background-color: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.plato-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.09);
+}
+
+.plato-card img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.plato-info {
+    padding: 20px;
+}
+
+.plato-categoria {
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.plato-info h3 {
+    margin: 10px 0;
+    color: var(--ink);
+    font-size: 20px;
+}
+
+.plato-info p {
+    min-height: 45px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.6;
+}
+.plato-footer {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid var(--line);
+}
+
+.plato-footer strong {
+    color: var(--gold-dark);
+    font-size: 19px;
+}
+.mensaje-vacio {
+    padding: 40px;
+    color: var(--muted);
+    text-align: center;
+}
+
+body.pagina-menu nav {
+    background-color: #fffdf8;
+}
+
+body.pagina-menu nav ul li a {
+    color: #40372d;
+}
