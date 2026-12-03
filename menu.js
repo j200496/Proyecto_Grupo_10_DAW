@@ -52,7 +52,7 @@ const platos = [
         categoria: "criolla",
         descripcion: "Arroz, habichuelas y carne guisada al estilo dominicano.",
         precio: 350,
-        imagen: "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=700"
+        imagen: "https://i.pinimg.com/1200x/70/34/12/7034128f64ce052c944fb8c96b717b9a.jpg"
     },
 
     {
@@ -60,7 +60,7 @@ const platos = [
         categoria: "criolla",
         descripcion: "Plátano majado con ajo, chicharrón y un toque especial.",
         precio: 500,
-        imagen: "https://images.unsplash.com/photo-1547592180-85f173990554?w=700"
+        imagen: "https://micocinadominicana.com/wp-content/uploads/2019/07/Mofongo-Smart-Little-Cookie-4-800x1091.jpg"
     },
     {
         nombre: "Sancocho Dominicano",
@@ -194,4 +194,3 @@ document.getElementById("filtroCategoria")
 
 
 mostrarPlatos(platos);
-
