@@ -25,15 +25,6 @@ document.addEventListener("DOMContentLoaded", function () {
     };
 
     const aviso = document.getElementById("avisoReserva");
-    const correoValido = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-
-    function hoyISO() {
-        const fecha = new Date();
-        const mes = String(fecha.getMonth() + 1).padStart(2, "0");
-        const dia = String(fecha.getDate()).padStart(2, "0");
-        return fecha.getFullYear() + "-" + mes + "-" + dia;
-    }
-
     campos.date.min = hoyISO();
 
     function marcar(campo, texto) {
@@ -50,72 +41,19 @@ document.addEventListener("DOMContentLoaded", function () {
         }
     }
 
-    function minutos(valor) {
-        const partes = valor.split(":");
-        return Number(partes[0]) * 60 + Number(partes[1]);
-    }
-
-    function horaPermitida(valor) {
-        const total = minutos(valor);
-        const comida = total >= 12 * 60 && total <= 17 * 60;
-        const cena = total >= 19 * 60 && total <= 23 * 60 + 59;
-        return comida || cena;
-    }
-
     function validar() {
-        let valido = true;
+        const datos = {};
+        Object.keys(campos).forEach(function (clave) {
+            datos[clave] = campos[clave].value;
+        });
 
-        if (campos.nombre.value.trim().length < 3) {
-            marcar(campos.nombre, "Escribe tu nombre y apellidos.");
-            valido = false;
-        } else {
-            marcar(campos.nombre, "");
-        }
+        const errores = validarReserva(datos);
 
-        const telefono = campos.telefono.value.replace(/\D/g, "");
-        if (telefono.length < 10) {
-            marcar(campos.telefono, "Introduce un teléfono de al menos 10 dígitos.");
-            valido = false;
-        } else {
-            marcar(campos.telefono, "");
-        }
+        Object.keys(errores).forEach(function (clave) {
+            marcar(campos[clave], errores[clave]);
+        });
 
-        if (!correoValido.test(campos.correo.value.trim())) {
-            marcar(campos.correo, "Introduce un correo válido.");
-            valido = false;
-        } else {
-            marcar(campos.correo, "");
-        }
-
-        if (!campos.date.value || campos.date.value < hoyISO()) {
-            marcar(campos.date, "Elige hoy o una fecha posterior.");
-            valido = false;
-        } else {
-            marcar(campos.date, "");
-        }
-
-        if (!campos.time.value || !horaPermitida(campos.time.value)) {
-            marcar(campos.time, "El horario es de 12:00 a 17:00 o de 19:00 a 23:59.");
-            valido = false;
-        } else {
-            marcar(campos.time, "");
-        }
-
-        if (!campos.guests.value) {
-            marcar(campos.guests, "Indica cuántas personas vienen.");
-            valido = false;
-        } else {
-            marcar(campos.guests, "");
-        }
-
-        if (!campos.occasion.value) {
-            marcar(campos.occasion, "Selecciona el motivo de la reserva.");
-            valido = false;
-        } else {
-            marcar(campos.occasion, "");
-        }
-
-        return valido;
+        return reservaValida(errores);
     }
 
     formulario.addEventListener("submit", function (evento) {
