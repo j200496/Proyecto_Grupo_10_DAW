@@ -34,7 +34,7 @@ Funciones que comprueban los datos del formulario de reserva (`formulario.html`)
 
 Se carga en `formulario.html` **antes** que `reservas.js`, que usa estas funciones para mostrar los errores en pantalla.
 
-### `app.js` *(pendiente)*
+### `app.js` 
 Lógica principal del sitio: cálculos y funciones propias de la temática del restaurante, y el registro de eventos con `addEventListener` (clics de botones, envío de formularios e interacciones en `index.html`).
 
 ### `storage.js` *(pendiente)*
