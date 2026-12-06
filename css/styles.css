@@ -1,4 +1,4 @@
-<<<<<<< HEAD:styles.css
+
 * {
     margin: 0;
     padding: 0;
@@ -741,8 +741,8 @@ body.pagina-interna {
         align-items: center;
     }
 }
-=======
-<<<<<<< HEAD:css/styles.css
+
+
 * {
     margin: 0;
     padding: 0;
@@ -998,7 +998,7 @@ nav ul li a {
     color: #eafd93;
     text-decoration: underline;
   }
-=======
+
 * {
     margin: 0;
     padding: 0;
@@ -1588,5 +1588,4 @@ body.pagina-menu nav ul li a {
         gap: 18px;
     }
 }
->>>>>>> 667e1f5b386031014a11a364f93b56ab5d3f8acb:styles.css
->>>>>>> main:css/styles.css
+
