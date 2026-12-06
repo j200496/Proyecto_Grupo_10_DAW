@@ -1,13 +1,68 @@
-    <!-- Sección de Proyectos o Novedades -->
-    <section id="proyectos" aria-labelledby="proyectos-title">
-      <h2 id="proyectos-title">Proyectos Destacados</h2>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Proyectos destacados del Grupo 10: el sistema de reservas RestoReserve y el menú digital.">
+  <title>Proyectos | RestoReserve</title>
+  <link rel="stylesheet" href="../styles/styles.css">
+</head>
+<body class="pagina-interna">
 
-      <article>
-        <figure>
-          <figcaption>Proyecto 1: Implementación y desarrollo.</figcaption>
-        </figure>
-        <h3>Título del Proyecto 1</h3>
-        <p>Resumen del impacto y alcance logrado por Grupo10.</p>
+  <header class="site-header">
+    <nav class="nav" aria-label="Navegación principal">
+      <a class="brand" href="../index.html">Resto<span>Reserve</span></a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="Nosotros.html">Nosotros</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="Proyectos.html" aria-current="page">Proyectos</a></li>
+        <li><a href="Menu.html">Menú</a></li>
+        <li><a href="Comidas.html">Comidas</a></li>
+        <li><a href="formulario.html">Hacer una reserva</a></li>
+        <li><a href="../index.html#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="menu-hero">
+    <p class="menu-subtitle">GRUPO 10</p>
+    <h1>Proyectos destacados</h1>
+    <p>Trabajos del equipo para llevar el restaurante y las reservas a la web.</p>
+  </section>
+
+  <main class="contenido-pagina">
+    <section id="proyectos" class="lista-proyectos" aria-labelledby="proyectos-title">
+      <h2 id="proyectos-title" class="menu-search">Lo que hemos construido</h2>
+
+      <article class="bloque">
+        <h3>RestoReserve: sistema de reservas</h3>
+        <p>Implementación del sitio y del formulario para solicitar mesa por fecha, hora y número de personas. El alcance cubre la página de inicio, el menú y el contacto del Grupo 10.</p>
+        <time datetime="2026-11-18">18 de noviembre de 2026</time>
+      </article>
+
+      <article class="bloque">
+        <h3>Menú digital con búsqueda</h3>
+        <p>Catálogo de platos con filtro por tipo de cocina y búsqueda por nombre, para que el comensal encuentre su comida antes de reservar.</p>
+        <p><a href="Menu.html">Abrir el menú</a></p>
+        <time datetime="2026-11-18">18 de noviembre de 2026</time>
+      </article>
+
+      <article class="bloque">
+        <h3>Página de contacto</h3>
+        <p>Formulario de dudas y sugerencias en el inicio, con validación del nombre, el correo y el mensaje antes de enviarlo.</p>
+        <p><a href="../index.html#contacto">Ir al contacto</a></p>
         <time datetime="2026-11-18">18 de noviembre de 2026</time>
       </article>
     </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <address>
+      <p>Grupo 10 — RestoReserve · Santiago de los Caballeros, República Dominicana</p>
+      <p>Email: <a href="mailto:restoreserve@grupo10.com">restoreserve@grupo10.com</a></p>
+    </address>
+  </footer>
+
+</body>
+</html>

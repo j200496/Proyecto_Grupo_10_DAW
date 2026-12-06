@@ -1,47 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tipos de comida de RestoReserve: dominicana, italiana, mexicana, japonesa y mariscos.">
+  <title>Comidas | RestoReserve</title>
+  <link rel="stylesheet" href="../styles/styles.css">
+</head>
+<body class="pagina-interna">
 
-<div class="filtro-comida">
-    <label for="filtroComida">Selecciona el tipo de comida:</label>
+  <header class="site-header">
+    <nav class="nav" aria-label="Navegación principal">
+      <a class="brand" href="../index.html">Resto<span>Reserve</span></a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="Nosotros.html">Nosotros</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="Proyectos.html">Proyectos</a></li>
+        <li><a href="Menu.html">Menú</a></li>
+        <li><a href="Comidas.html" aria-current="page">Comidas</a></li>
+        <li><a href="formulario.html">Hacer una reserva</a></li>
+        <li><a href="../index.html#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <select id="filtroComida">
+  <section class="menu-hero">
+    <p class="menu-subtitle">ESPECIALIDADES</p>
+    <h1>Tipos de comida</h1>
+    <p>Filtra por cocina y conoce las especialidades que puedes pedir en RestoReserve. El detalle de cada plato está en el menú.</p>
+  </section>
+
+  <main class="contenido-pagina">
+    <div class="filtro-comida">
+      <label for="filtroComida">Selecciona el tipo de comida:</label>
+      <select id="filtroComida">
         <option value="todos">Todos los tipos de comida</option>
         <option value="dominicana">Comida dominicana</option>
         <option value="italiana">Comida italiana</option>
         <option value="mexicana">Comida mexicana</option>
         <option value="japonesa">Comida japonesa</option>
         <option value="mariscos">Mariscos</option>
-    </select>
-</div>
+      </select>
+    </div>
 
-
-<div id="listaRestaurantes">
-
-    <div class="restaurante" data-comida="dominicana">
+    <div id="listaRestaurantes">
+      <article class="restaurante" data-comida="dominicana">
         <h3>La Casa del Sabor</h3>
         <p>Especialidad en comida dominicana y platos tradicionales.</p>
-    </div>
+      </article>
 
-    <div class="restaurante" data-comida="italiana">
+      <article class="restaurante" data-comida="italiana">
         <h3>Restaurante Italiano</h3>
         <p>Pastas, pizzas y comida italiana.</p>
-    </div>
+      </article>
 
-    <div class="restaurante" data-comida="mexicana">
+      <article class="restaurante" data-comida="mexicana">
         <h3>El Sabor Mexicano</h3>
         <p>Tacos, burritos y comida mexicana.</p>
-    </div>
+      </article>
 
-    <div class="restaurante" data-comida="japonesa">
+      <article class="restaurante" data-comida="japonesa">
         <h3>Tokyo Restaurant</h3>
         <p>Sushi y platos japoneses.</p>
-    </div>
+      </article>
 
-    <div class="restaurante" data-comida="mariscos">
+      <article class="restaurante" data-comida="mariscos">
         <h3>Mar y Tierra</h3>
         <p>Pescados y mariscos frescos.</p>
+      </article>
     </div>
 
-</div>
+    <p id="mensajeComida" role="status"></p>
+    <p style="text-align:center; margin-top:28px;"><a href="Menu.html">Ver los platos del menú</a></p>
+  </main>
 
-<p id="mensajeComida"></p>
+  <footer class="pie-pagina">
+    <address>
+      <p>Grupo 10 — RestoReserve · Santiago de los Caballeros, República Dominicana</p>
+      <p>Email: <a href="mailto:restoreserve@grupo10.com">restoreserve@grupo10.com</a></p>
+    </address>
+  </footer>
 
-<script src="script.js"></script>
+  <script src="../js/comidas.js"></script>
+</body>
+</html>

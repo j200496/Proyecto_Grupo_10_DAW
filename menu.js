@@ -65,7 +65,7 @@ const platos = [
     {
         nombre: "Sancocho Dominicano",
         categoria: "criolla",
-        descripcion: "Guiso espeso de carnes, víveres y verduras ",
+        descripcion: "Guiso espeso de carnes, víveres y verduras.",
         precio: 500,
         imagen: "https://www.cocinadominicana.com/wp-content/uploads/2011/01/recipe-sancocho-ClaraGon002212.jpg"
     },
